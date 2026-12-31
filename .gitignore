@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+# Created again on every run
+risk_report.xlsx
+prices.csv
+# Private notes
+review/
+# PDF copy of the notebook
+fund_risk_check.pdf
